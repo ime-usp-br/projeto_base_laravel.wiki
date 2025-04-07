@@ -1,4 +1,4 @@
-# Autenticação no Projeto Base USP
+# Autenticação
 
 O sistema de autenticação do Projeto Base USP é **híbrido**, oferecendo múltiplas maneiras para os usuários acessarem a aplicação, adaptando-se tanto à comunidade USP quanto a possíveis usuários externos.
 
