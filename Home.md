@@ -1,4 +1,4 @@
-# Home - Projeto Base USP (Laravel 11)
+# Projeto Base USP (Laravel 11)
 
 ## Visão Geral do Projeto
 
